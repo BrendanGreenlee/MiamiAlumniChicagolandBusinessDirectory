@@ -1,0 +1,1 @@
+<html><body><h1>Events</h1><div id="events"></div><script>async function load() { const [c, m] = await Promise.all([fetch("chicago.json").then(r=>r.json()), fetch("miami.json").then(r=>r.json())]); document.getElementById("events").innerText = JSON.stringify([...c, ...m]); } load();</script></body></html>
